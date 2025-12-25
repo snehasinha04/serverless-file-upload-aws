@@ -59,10 +59,13 @@ https://zmerz6ngb7.execute-api.ap-south-1.amazonaws.com/prod/upload
 }
 ```
 
-<table align="center">
-<img src="https://github.com/user-attachments/assets/0c064eca-ebc9-4b11-a18d-793741c869c9"  width="400" alt="image"/>
+<p align="center">
+
+<img src="https://github.com/user-attachments/assets/0c064eca-ebc9-4b11-a18d-793741c869c9"  width="400" alt="image" style="margin-right:50px;"/>
+  
+  
   <img src="https://github.com/user-attachments/assets/37139858-283c-47fe-ba91-b5672c754aaf" width="400" alt="image" />
-</table>
+</p>
 
 Note: API Gateway must be deployed to the prod stage before testing.
 
