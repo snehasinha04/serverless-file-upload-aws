@@ -1,0 +1,4 @@
+POST /upload
+Purpose: Upload files to S3
+Trigger: API Gateway → Lambda
+Security: IAM role / API key
